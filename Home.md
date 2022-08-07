@@ -1,6 +1,6 @@
 # Introduction
 
-**Understudy Creator** is a Blender add-on creates a lightweight render-able mesh character based on a Rigify metarig. This can be helpful in roughing out animation before a real character has been designed, like when creating a 3D animatic.
+**Understudy Creator** is a Blender add-on that creates a lightweight render-able mesh character based on a Rigify metarig. This can be helpful in roughing out animation before a real character has been designed, like when creating a 3D animatic.
 
 ![image](https://user-images.githubusercontent.com/11555816/183312671-7835cbf6-6e4a-4f94-b064-e615886cab5d.png)
 
